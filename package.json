@@ -10,13 +10,13 @@
     "test:a11y": "node tests/a11y.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
-    "eslint": "10.15.0",
+    "eslint": "10.17.0",
     "eslint-plugin-html": "8.2.1",
     "espree": "11.2.0",
-    "globals": "17.14.0",
-    "playwright": "1.65.1",
-    "typescript": "7.0.2"
+    "globals": "17.15.1",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
   }
 }
